@@ -24,7 +24,7 @@ public class Club {
 
     @OneToOne(targetEntity = Coach.class,cascade = CascadeType.PERSIST)
     @JoinColumn(name = "coach_id", referencedColumnName = "id")
-    Coach coach;
+    private Coach coach;
 
     @OneToMany(targetEntity =  Player.class,fetch = FetchType.LAZY,mappedBy = "club" )
     private List<Player> players;
